@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url(race.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100vh;
+}
+
+div {
+    position: absolute;
+    top: 500px;
+    left: -30px;
+    animation: drive 2s;
+}
+
+@keyframes drive{
+    100% {
+        left: 90%;
+    }
+}
